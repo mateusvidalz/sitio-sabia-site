@@ -63,6 +63,7 @@
     <a href="#almanaque">Almanaque</a>
     <a href="#perguntas">Perguntas</a>
   </nav>
+  <ul class="redes redes-topo" data-redes hidden aria-label="Redes sociais"></ul>
   <span class="selo" data-steam>Em breve na Steam</span>
 </header>
 
@@ -80,6 +81,7 @@
       <a class="botao" href="#trailer">Assistir ao trailer</a>
       <span class="aviso" data-steam-texto>Em breve para PC, na Steam</span>
     </div>
+    <ul class="redes redes-capa" data-redes hidden aria-label="Redes sociais"></ul>
   </div>
 </section>
 
@@ -324,9 +326,14 @@
 <footer class="rodape">
   <img src="img/nome.png" alt="Sítio Sabiá" width="520" height="250" loading="lazy">
   <p><span data-steam-texto>Em breve para PC, na Steam</span></p>
+  <div class="redes-rodape" data-redes hidden>
+    <p class="rotulo">Acompanhe o sítio</p>
+    <ul class="redes" aria-label="Redes sociais"></ul>
+  </div>
   <p class="miudo">© 2026 Sítio Sabiá: Vida na Roça</p>
 </footer>
 
+<script src="js/icones.js"></script>
 <script src="js/dados.js"></script>
 <script src="js/site.js"></script>
 </body>

@@ -69,6 +69,25 @@ h2 {
 }
 a.selo:hover { background: var(--brasa); }
 
+/* ---------- redes sociais ---------- */
+.redes { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.redes[hidden], .redes-rodape[hidden] { display: none; }
+.redes a {
+  display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%;
+  border: 1px solid var(--ocre); color: var(--papel); background: rgba(23, 21, 14, .55);
+  transition: transform .16s ease, background-color .16s ease, border-color .16s ease, color .16s ease;
+}
+.redes svg { width: 17px; height: 17px; fill: currentColor; }
+.redes a:hover, .redes a:focus-visible { background: var(--ferrugem); border-color: var(--ferrugem); color: var(--papel); transform: rotate(-8deg) scale(1.08); }
+.redes a:focus-visible { outline: 2px solid var(--ouro); outline-offset: 3px; }
+.redes-topo { flex: none; flex-wrap: nowrap; }
+.redes-capa { display: none; }
+.redes-rodape { display: grid; justify-items: center; gap: 12px; margin-top: 10px; }
+.redes-rodape .rotulo { color: var(--ouro); font-weight: 400; }
+.redes-rodape .redes { gap: 12px; justify-content: center; }
+.redes-rodape .redes a { width: 46px; height: 46px; }
+.redes-rodape .redes svg { width: 21px; height: 21px; }
+
 /* ---------- capa ---------- */
 .capa { position: relative; isolation: isolate; display: flex; align-items: center; min-height: clamp(440px, 46vw, 660px); padding: clamp(32px, 6vw, 72px) var(--borda) clamp(48px, 7vw, 96px); overflow: hidden; }
 .capa-fundo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 38% 50%; z-index: -2; }
@@ -222,6 +241,10 @@ td:first-child { font-weight: 700; }
   .topo { flex-wrap: wrap; }
   .menu { order: 3; width: 100%; margin-left: 0; }
   .selo { margin-left: auto; }
+  .redes-topo { display: none; }
+  .redes-capa:not([hidden]) { display: flex; gap: 10px; }
+  .redes-capa a { width: 42px; height: 42px; }
+  .redes-capa svg { width: 19px; height: 19px; }
   html { scroll-padding-top: 118px; }
   .prancha, .prancha.vira { grid-template-columns: 1fr; }
   .prancha.vira img { order: 0; }
@@ -243,4 +266,6 @@ td:first-child { font-weight: 700; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .botao { transition: none; }
+  .redes a { transition: none; }
+  .redes a:hover, .redes a:focus-visible { transform: none; }
 }

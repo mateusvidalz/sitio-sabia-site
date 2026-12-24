@@ -16,6 +16,32 @@
     });
   }
 
+  // ---------- redes sociais ----------
+  // Preencha o endereço de cada rede. As que ficarem vazias não aparecem no site.
+  var REDES = [
+    ["instagram", "Instagram", ""],
+    ["tiktok", "TikTok", ""],
+    ["youtube", "YouTube", ""],
+    ["x", "X", ""],
+    ["facebook", "Facebook", ""],
+    ["discord", "Discord", ""],
+    ["twitch", "Twitch", ""],
+    ["threads", "Threads", ""]
+  ].filter(function (r) { return r[2]; });
+  var SVG = "http://www.w3.org/2000/svg";
+  document.querySelectorAll("[data-redes]").forEach(function (caixa) {
+    if (!REDES.length || !window.ICONES) return;
+    var lista = caixa.querySelector("ul") || caixa;
+    REDES.forEach(function (r) {
+      var a = el("a"); a.href = r[2]; a.target = "_blank"; a.rel = "me noopener";
+      a.title = r[1]; a.setAttribute("aria-label", "Sítio Sabiá no " + r[1]);
+      var svg = document.createElementNS(SVG, "svg"); svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true");
+      var d = document.createElementNS(SVG, "path"); d.setAttribute("d", window.ICONES[r[0]]); svg.appendChild(d); a.appendChild(svg);
+      var li = el("li"); li.appendChild(a); lista.appendChild(li);
+    });
+    caixa.hidden = false;
+  });
+
   // ---------- números da vitrine ----------
   [[D.numeros.culturas, "culturas"], [D.numeros.animais, "tipos de animais"], [D.numeros.peixes, "espécies de peixe"],
    [D.numeros.moradores, "moradores"], [D.numeros.festas, "festas no ano"]].forEach(function (n) {
