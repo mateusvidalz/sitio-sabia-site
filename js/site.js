@@ -19,10 +19,10 @@
   // ---------- redes sociais ----------
   // Preencha o endereço de cada rede. As que ficarem vazias não aparecem no site.
   var REDES = [
-    ["instagram", "Instagram", ""],
-    ["tiktok", "TikTok", ""],
+    ["instagram", "Instagram", "https://www.instagram.com/jogositiosabia/"],
+    ["tiktok", "TikTok", "https://www.tiktok.com/@jogositiosabia"],
+    ["x", "X", "https://x.com/jogositiosabia"],
     ["youtube", "YouTube", ""],
-    ["x", "X", ""],
     ["facebook", "Facebook", ""],
     ["discord", "Discord", ""],
     ["twitch", "Twitch", ""],
