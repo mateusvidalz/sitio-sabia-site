@@ -46,7 +46,7 @@
       "gamePlatform": "PC",
       "operatingSystem": "Windows",
       "applicationCategory": "Game",
-      "playMode": "https://schema.org/SinglePlayer",
+      "playMode": ["https://schema.org/SinglePlayer", "https://schema.org/MultiPlayer"],
       "inLanguage": "pt-BR"
     }
   ]
@@ -141,6 +141,10 @@
       <h3>Descubra a natureza</h3>
       <p>Anote no caderno 30 bichos silvestres, como o sabiá, o tucano e o lobo-guará.</p>
     </div>
+    <div>
+      <h3>Chame os amigos</h3>
+      <p>Jogue sozinho ou abra o seu sítio para até 5 fazendas, com servidor próprio. <a href="#amigos">Veja como</a>.</p>
+    </div>
   </div>
 </section>
 
@@ -195,6 +199,7 @@
         <button type="button" role="tab" id="aba-pesca" data-aba="pesca">Pesca</button>
         <button type="button" role="tab" id="aba-producao" data-aba="producao">Produção</button>
         <button type="button" role="tab" id="aba-vila" data-aba="vila">Vila e arredores</button>
+        <button type="button" role="tab" id="aba-amigos" data-aba="amigos">Jogar com amigos</button>
       </div>
 
       <div class="ficha" id="comecar" role="tabpanel" aria-labelledby="aba-comecar">
@@ -311,6 +316,58 @@
         <h4>Lugares</h4>
         <ul class="lista-def" id="lugares"></ul>
       </div>
+
+      <div class="ficha" id="amigos" role="tabpanel" aria-labelledby="aba-amigos" hidden>
+        <p class="abre">O jogo não tem servidor oficial. Um de vocês abre o sítio no próprio computador e os outros entram nele.</p>
+        <div class="colunas">
+          <div>
+            <h4>Como é jogar junto</h4>
+            <ul class="pontos">
+              <li>Cabem até 5 fazendas. Cada jogador tem a sua, com dinheiro, bichos e lavoura próprios.</li>
+              <li>Vocês se encontram na vila, no rio e na estrada dos vizinhos.</li>
+              <li>O relógio, o clima e os preços são de todos. Um dia no sítio leva 90 minutos de verdade.</li>
+              <li>O sítio fica aberto enquanto o jogo de quem abriu estiver aberto.</li>
+              <li>Dormir não pula o tempo, só recupera a energia.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>O que precisa</h4>
+            <ul class="pontos">
+              <li>Todos com o jogo, na mesma versão.</li>
+              <li>O <a href="https://tailscale.com/download" target="_blank" rel="noopener">Tailscale</a> instalado em cada computador. Ele é gratuito para uso pessoal e liga os computadores sem mexer no roteador.</li>
+              <li>Uma senha combinada entre vocês.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h4>Passo a passo</h4>
+        <ol class="passos">
+          <li>
+            <b>Todos instalam o Tailscale</b>
+            <span>Baixe em tailscale.com/download, instale e entre com uma conta Google, Microsoft, Apple ou GitHub. O ícone dele fica perto do relógio do Windows.</span>
+          </li>
+          <li>
+            <b>Quem vai abrir o sítio compartilha o computador</b>
+            <span>No painel do Tailscale, abra <i>Machines</i>, clique no menu do seu computador e escolha <i>Share</i>. Copie o link de convite e mande para cada amigo. Cada um abre o link e aceita.</span>
+          </li>
+          <li>
+            <b>Abra o seu sítio</b>
+            <span>No jogo, entre em <i>Jogar online com amigos</i>, escreva seu nome e a senha e clique em <i>Abrir meu sítio</i>. Se o Windows perguntar sobre o firewall, clique em <i>Permitir</i>. O jogo mostra o seu endereço, que começa com 100.</span>
+          </li>
+          <li>
+            <b>Os amigos entram</b>
+            <span>Cada amigo abre o jogo, entra em <i>Jogar online com amigos</i>, escreve o nome, o endereço de quem abriu e a senha, e clica em <i>Entrar no servidor</i>.</span>
+          </li>
+        </ol>
+
+        <h4>Dicas</h4>
+        <ul class="pontos">
+          <li>Entre sempre com o mesmo nome para voltar à sua fazenda.</li>
+          <li>Passe a senha só para quem vai jogar.</li>
+          <li>O endereço aparece de novo no menu do jogo, na tecla <kbd>Esc</kbd>.</li>
+          <li>O convite direto pela Steam ainda não existe. Por enquanto, o caminho é este.</li>
+        </ul>
+      </div>
     </section>
   </div>
 </section>
@@ -321,7 +378,7 @@
     <div><dt>Quando o jogo sai?</dt><dd>Em breve. A data ainda não foi anunciada.</dd></div>
     <div><dt>Onde vou poder jogar?</dt><dd>No PC, pela Steam.</dd></div>
     <div><dt>Em que idioma?</dt><dd>Português do Brasil.</dd></div>
-    <div><dt>É para quantos jogadores?</dt><dd>Um jogador. Está nos planos, para uma atualização depois do lançamento, jogar com até mais 3 amigos, com um de vocês hospedando a partida.</dd></div>
+    <div><dt>É para quantos jogadores?</dt><dd>Um jogador. Quem quiser pode abrir o sítio para os amigos, com até 5 fazendas em servidor próprio. O passo a passo está no <a href="#amigos">Almanaque</a>.</dd></div>
     <div><dt>O almanaque conta tudo?</dt><dd>Não. Ele mostra o que existe no jogo. Preços, lugares de peixe, gostos dos moradores e raridades ficam para você descobrir.</dd></div>
   </dl>
 </section>
