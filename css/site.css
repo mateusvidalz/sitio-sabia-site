@@ -24,6 +24,17 @@
   --borda: clamp(16px, 4vw, 40px);
 }
 
+/* As letras da marca não têm russo nem chinês: cada idioma completa com uma parecida */
+:lang(ru) {
+  --titulo: "Shrikhand", "Lobster", "Georgia", serif;
+  --rotulo: "Podkova", "Rockwell", "Georgia", serif;
+}
+:lang(zh) {
+  --titulo: "Shrikhand", "Noto Serif SC", "Songti SC", "SimSun", serif;
+  --rotulo: "Bevan", "Noto Serif SC", "Songti SC", "SimSun", serif;
+  --corpo: "Alegreya", "Noto Serif SC", "Songti SC", "Microsoft YaHei", serif;
+}
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 body {
@@ -68,6 +79,23 @@ h2 {
   box-shadow: 0 0 0 3px var(--fundo), 0 0 0 4px var(--ocre); text-decoration: none; white-space: nowrap;
 }
 a.selo:hover { background: var(--brasa); }
+
+/* ---------- idiomas ---------- */
+.idiomas { position: relative; flex: none; }
+.idiomas summary {
+  display: flex; align-items: center; gap: 7px; list-style: none; cursor: pointer; white-space: nowrap;
+  color: var(--mudo); font-weight: 500; padding: 6px 4px; border-radius: 6px;
+}
+.idiomas summary::-webkit-details-marker { display: none; }
+.idiomas summary:hover, .idiomas[open] summary { color: var(--papel); }
+.idiomas svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.idiomas-lista {
+  position: absolute; right: 0; top: calc(100% + 10px); z-index: 30; min-width: 168px; padding: 6px;
+  background: var(--fundo-2); border: 1px solid var(--ocre); border-radius: 10px; box-shadow: 0 12px 28px rgba(0, 0, 0, .5);
+}
+.idiomas-lista a { display: block; padding: 9px 12px; border-radius: 6px; text-decoration: none; font-family: "Alegreya", "Noto Serif SC", "Microsoft YaHei", serif; }
+.idiomas-lista a:hover { background: rgba(236, 217, 168, .1); color: var(--papel); }
+.idiomas-lista a[aria-current] { color: var(--ouro); font-weight: 700; }
 
 /* ---------- redes sociais ---------- */
 .redes { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
@@ -260,6 +288,8 @@ td:first-child { font-weight: 700; }
   .redes-capa a { width: 42px; height: 42px; }
   .redes-capa svg { width: 19px; height: 19px; }
   html { scroll-padding-top: 118px; }
+  .idiomas { margin-left: auto; }
+  .idiomas + .selo { margin-left: 0; }
   .prancha, .prancha.vira { grid-template-columns: 1fr; }
   .prancha.vira img { order: 0; }
   .ano-corpo { grid-template-columns: 1fr; }
@@ -267,6 +297,9 @@ td:first-child { font-weight: 700; }
 }
 @media (max-width: 620px) {
   body { font-size: 1.06rem; }
+  .idioma-atual { display: none; }
+  .idiomas-lista { right: 0; }
+  .marca span { display: none; }      /* o letreiro grande vem logo abaixo */
   .capa { align-items: flex-end; min-height: 560px; }
   .capa-fundo { object-position: 66% 30%; }
   .capa::after { background: linear-gradient(0deg, var(--fundo) 8%, rgba(23, 21, 14, .86) 42%, rgba(23, 21, 14, .1) 74%); }
@@ -283,3 +316,10 @@ td:first-child { font-weight: 700; }
   .redes a { transition: none; }
   .redes a:hover, .redes a:focus-visible { transform: none; }
 }
+/* russo e chinês: pesos e espaços que combinam com as letras deles */
+.folha h3:lang(ru), .folha h4:lang(ru), .faixa:lang(ru), .dupla h3:lang(ru), .selo:lang(ru), .botao:lang(ru), th:lang(ru), .perguntas dt:lang(ru), .abas button:lang(ru), .estacoes button:lang(ru) { font-weight: 700; }
+h2:lang(zh), .folha h3:lang(zh), .folha h4:lang(zh), .faixa:lang(zh), .dupla h3:lang(zh), .selo:lang(zh), .botao:lang(zh), th:lang(zh), .perguntas dt:lang(zh), .abas button:lang(zh), .estacoes button:lang(zh) { font-weight: 900; }
+h2:lang(zh) { font-size: clamp(1.9rem, 4.6vw, 3.2rem); line-height: 1.2; }
+.folha h4:lang(zh), th:lang(zh) { letter-spacing: .04em; }
+.marca span:lang(zh) { font-weight: 700; }
+:lang(zh) { font-style: normal !important; }

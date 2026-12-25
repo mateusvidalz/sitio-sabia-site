@@ -191,7 +191,7 @@ window.SITIO = {
     {
      "n": "Arraiá do Sabiá",
      "dia": 10,
-     "d": "Fogueira, bandeirinhas e quadrilha na praça. Dance com os vizinhos!"
+     "d": "Fogueira, bandeirinhas, pamonha e quadrilha na praça. Dance com os vizinhos!"
     },
     {
      "n": "Noite de Natal",
@@ -487,7 +487,7 @@ window.SITIO = {
  "moradores": [
   {
    "n": "Seu Bento",
-   "papel": "vizinho, Fazenda Boa Vista"
+   "papel": "Vizinho, Fazenda Boa Vista"
   },
   {
    "n": "Seu Bené",
@@ -503,7 +503,7 @@ window.SITIO = {
   },
   {
    "n": "Vó Dita",
-   "papel": "vizinha, Chácara Girassol"
+   "papel": "Vizinha, Chácara Girassol"
   },
   {
    "n": "Júlia",

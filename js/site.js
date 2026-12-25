@@ -3,16 +3,18 @@
   "use strict";
   var D = window.SITIO;
   var $ = function (id) { return document.getElementById(id); };
+  // textos que este arquivo escreve: nas páginas em outro idioma, a tradução vem em SITIO.txt
+  function t(k) { return (D.txt && D.txt[k]) || k; }
   function el(tag, texto, classe) { var e = document.createElement(tag); if (texto != null) e.textContent = texto; if (classe) e.className = classe; return e; }
 
   // Quando a página da Steam existir, coloque o endereço aqui: os avisos "em breve" viram botões.
   var STEAM = "";
   if (STEAM) {
     document.querySelectorAll("[data-steam]").forEach(function (s) {
-      var a = el("a", "Ver na Steam", s.className); a.href = STEAM; a.rel = "noopener"; s.replaceWith(a);
+      var a = el("a", t("Ver na Steam"), s.className); a.href = STEAM; a.rel = "noopener"; s.replaceWith(a);
     });
     document.querySelectorAll("[data-steam-texto]").forEach(function (s) {
-      var a = el("a", "Adicionar à lista de desejos na Steam"); a.href = STEAM; a.rel = "noopener"; s.replaceWith(a);
+      var a = el("a", t("Adicionar à lista de desejos na Steam")); a.href = STEAM; a.rel = "noopener"; s.replaceWith(a);
     });
   }
 
@@ -34,7 +36,7 @@
     var lista = caixa.querySelector("ul") || caixa;
     REDES.forEach(function (r) {
       var a = el("a"); a.href = r[2]; a.target = "_blank"; a.rel = "me noopener";
-      a.title = r[1]; a.setAttribute("aria-label", "Sítio Sabiá no " + r[1]);
+      a.title = r[1]; a.setAttribute("aria-label", t("Sítio Sabiá no %s").replace("%s", r[1]));
       var svg = document.createElementNS(SVG, "svg"); svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true");
       var d = document.createElementNS(SVG, "path"); d.setAttribute("d", window.ICONES[r[0]]); svg.appendChild(d); a.appendChild(svg);
       var li = el("li"); li.appendChild(a); lista.appendChild(li);
@@ -45,7 +47,7 @@
   // ---------- números da vitrine ----------
   [[D.numeros.culturas, "culturas"], [D.numeros.animais, "tipos de animais"], [D.numeros.peixes, "espécies de peixe"],
    [D.numeros.moradores, "moradores"], [D.numeros.festas, "festas no ano"]].forEach(function (n) {
-    var li = el("li"); li.appendChild(el("b", n[0])); li.appendChild(document.createTextNode(n[1])); $("numeros").appendChild(li);
+    var li = el("li"); li.appendChild(el("b", n[0])); li.appendChild(document.createTextNode(t(n[1]))); $("numeros").appendChild(li);
   });
 
   // ---------- o ano no sítio ----------
@@ -58,7 +60,7 @@
     var ul = el("ul", null, "itens");
     itens.forEach(function (i) {
       var li = el("li", typeof i === "string" ? i : i.n);
-      if (marca && i.rebrota) li.appendChild(el("small", "rebrota"));
+      if (marca && i.rebrota) li.appendChild(el("small", t("rebrota")));
       ul.appendChild(li);
     });
     s.appendChild(ul); return s;
@@ -73,30 +75,30 @@
     });
 
     var folhinha = el("div", null, "folhinha"), grade = el("div", null, "folhinha-grade");
-    SEMANA.forEach(function (s) { grade.appendChild(el("span", s, "sem")); });
+    SEMANA.forEach(function (s) { grade.appendChild(el("span", t(s), "sem")); });
     var festas = {}; e.festas.forEach(function (f) { festas[f.dia] = f; });
     for (var d = 1; d <= D.dias; d++) {
       var c = el("span", d);
       if (festas[d]) { c.className = "festa"; c.title = festas[d].n; }
-      else if (d === D.feira) { c.className = "feira"; c.title = "Dia de feira"; }
+      else if (d === D.feira) { c.className = "feira"; c.title = t("Dia de feira"); }
       grade.appendChild(c);
     }
     folhinha.appendChild(grade);
     var leg = el("ul", null, "legenda");
     e.festas.forEach(function (f) {
       var li = el("li"); li.appendChild(el("span", f.dia, "dia festa"));
-      var t = el("div"); t.appendChild(el("b", f.n)); t.appendChild(el("small", f.d)); li.appendChild(t); leg.appendChild(li);
+      var tx = el("div"); tx.appendChild(el("b", f.n)); tx.appendChild(el("small", f.d)); li.appendChild(tx); leg.appendChild(li);
     });
     var lf = el("li"); lf.appendChild(el("span", D.feira, "dia feira"));
-    var tf = el("div"); tf.appendChild(el("b", "Dia de feira")); tf.appendChild(el("small", "Todo dia " + D.feira + ", em qualquer estação.")); lf.appendChild(tf); leg.appendChild(lf);
+    var tf = el("div"); tf.appendChild(el("b", t("Dia de feira"))); tf.appendChild(el("small", t("Todo dia %d, em qualquer estação.").replace("%d", D.feira))); lf.appendChild(tf); leg.appendChild(lf);
     folhinha.appendChild(leg);
     corpo.appendChild(folhinha);
 
     var col = el("div", null, "colheitas");
-    col.appendChild(grupo("Na lavoura", e.culturas, true));
-    col.appendChild(grupo("Flores", e.flores));
-    col.appendChild(grupo("No pomar", e.frutas));
-    col.appendChild(grupo("No mato", e.mato));
+    col.appendChild(grupo(t("Na lavoura"), e.culturas, true));
+    col.appendChild(grupo(t("Flores"), e.flores));
+    col.appendChild(grupo(t("No pomar"), e.frutas));
+    col.appendChild(grupo(t("No mato"), e.mato));
     corpo.appendChild(col);
   }
 
@@ -126,14 +128,14 @@
     });
   }
   def("ferramentas", D.ferramentas, function (f) { return f.n; }, function (f) { return f.d; });
-  $("niveis").textContent = D.niveis.join(", ").toLowerCase();
+  $("niveis").textContent = D.niveis.join(t(", ")).toLowerCase();
   def("habilidades", D.habilidades, function (h) { return h.n; }, function (h) { return h.d; });
   D.bichos.forEach(function (b) {
     var tr = el("tr"); [b.n, b.onde, b.da, b.filhote].forEach(function (t) { tr.appendChild(el("td", t)); }); $("tabela-bichos").appendChild(tr);
   });
   def("estimacao", D.estimacao, function (b) { return b.n; }, function (b) { return b.d; });
   $("tamanhos").textContent = D.tamanhos.join(" · ");
-  def("pontos", D.pontos, function (p) { return p.lugar; }, function (p) { return p.pontos.join(", "); });
+  def("pontos", D.pontos, function (p) { return p.lugar; }, function (p) { return p.pontos.join(t(", ")); });
   $("n-peixes").textContent = D.peixes.length;
   D.peixes.forEach(function (p) { $("peixes").appendChild(el("li", p)); });
   def("maquinas", D.maquinas, function (m) { return m.n; }, function (m) { return m.d; });
@@ -165,6 +167,11 @@
   function daHash() { var h = location.hash.slice(1); if (nomes.indexOf(h) >= 0) abre(h, true); }
   abre(nomes[0], false); daHash();
   window.addEventListener("hashchange", daHash);
+
+  // ---------- seletor de idioma: fecha ao clicar fora ou com Esc ----------
+  var idi = document.querySelector(".idiomas");
+  document.addEventListener("click", function (ev) { if (idi.open && !idi.contains(ev.target)) idi.open = false; });
+  idi.addEventListener("keydown", function (ev) { if (ev.key === "Escape") { idi.open = false; idi.querySelector("summary").focus(); } });
 
   // ---------- rolo de imagens ----------
   var rolo = $("rolo");
