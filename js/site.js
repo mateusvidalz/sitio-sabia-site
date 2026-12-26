@@ -45,7 +45,7 @@
   });
 
   // ---------- números da vitrine ----------
-  [[D.numeros.culturas, "culturas"], [D.numeros.animais, "tipos de animais"], [D.numeros.peixes, "espécies de peixe"],
+  [[D.numeros.culturas, "culturas de horta"], [D.numeros.animais, "tipos de animais"], [D.numeros.peixes, "espécies de peixe"],
    [D.numeros.moradores, "moradores"], [D.numeros.festas, "festas no ano"]].forEach(function (n) {
     var li = el("li"); li.appendChild(el("b", n[0])); li.appendChild(document.createTextNode(t(n[1]))); $("numeros").appendChild(li);
   });

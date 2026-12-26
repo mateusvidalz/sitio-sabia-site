@@ -15,12 +15,40 @@ window.SITIO = {
      "rebrota": false
     },
     {
-     "n": "Fresa",
+     "n": "Pepino",
      "rebrota": true
     },
     {
-     "n": "Pepino",
+     "n": "Maíz",
      "rebrota": true
+    },
+    {
+     "n": "Tomate",
+     "rebrota": true
+    },
+    {
+     "n": "Sandía",
+     "rebrota": false
+    },
+    {
+     "n": "Pimiento",
+     "rebrota": true
+    },
+    {
+     "n": "Calabaza",
+     "rebrota": false
+    },
+    {
+     "n": "Batata",
+     "rebrota": true
+    },
+    {
+     "n": "Berenjena",
+     "rebrota": true
+    },
+    {
+     "n": "Soja",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -54,6 +82,14 @@ window.SITIO = {
    "n": "Verano",
    "culturas": [
     {
+     "n": "Lechuga",
+     "rebrota": false
+    },
+    {
+     "n": "Papa",
+     "rebrota": false
+    },
+    {
      "n": "Pepino",
      "rebrota": true
     },
@@ -72,6 +108,26 @@ window.SITIO = {
     {
      "n": "Pimiento",
      "rebrota": true
+    },
+    {
+     "n": "Calabaza",
+     "rebrota": false
+    },
+    {
+     "n": "Zanahoria",
+     "rebrota": false
+    },
+    {
+     "n": "Batata",
+     "rebrota": true
+    },
+    {
+     "n": "Berenjena",
+     "rebrota": true
+    },
+    {
+     "n": "Soja",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -110,24 +166,32 @@ window.SITIO = {
    "n": "Otoño",
    "culturas": [
     {
-     "n": "Maíz",
+     "n": "Lechuga",
+     "rebrota": false
+    },
+    {
+     "n": "Fresa",
      "rebrota": true
     },
     {
-     "n": "Calabaza",
-     "rebrota": false
+     "n": "Maíz",
+     "rebrota": true
     },
     {
      "n": "Zanahoria",
      "rebrota": false
     },
     {
-     "n": "Batata",
-     "rebrota": true
+     "n": "Col verde",
+     "rebrota": false
     },
     {
-     "n": "Berenjena",
-     "rebrota": true
+     "n": "Rábano",
+     "rebrota": false
+    },
+    {
+     "n": "Soja",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -164,6 +228,18 @@ window.SITIO = {
   {
    "n": "Invierno",
    "culturas": [
+    {
+     "n": "Lechuga",
+     "rebrota": false
+    },
+    {
+     "n": "Fresa",
+     "rebrota": true
+    },
+    {
+     "n": "Zanahoria",
+     "rebrota": false
+    },
     {
      "n": "Col verde",
      "rebrota": false
@@ -579,7 +655,7 @@ window.SITIO = {
   }
  ],
  "numeros": {
-  "culturas": 19,
+  "culturas": 15,
   "animais": 17,
   "peixes": 21,
   "moradores": 10,
@@ -587,7 +663,7 @@ window.SITIO = {
  },
  "txt": {
   "tipos de animais": "tipos de animales",
-  "culturas": "cultivos",
+  "culturas de horta": "cultivos de huerta",
   "espécies de peixe": "especies de peces",
   "moradores": "vecinos",
   "festas no ano": "fiestas al año",

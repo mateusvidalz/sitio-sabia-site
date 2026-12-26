@@ -15,12 +15,40 @@ window.SITIO = {
      "rebrota": false
     },
     {
-     "n": "Strawberry",
+     "n": "Cucumber",
      "rebrota": true
     },
     {
-     "n": "Cucumber",
+     "n": "Corn",
      "rebrota": true
+    },
+    {
+     "n": "Tomato",
+     "rebrota": true
+    },
+    {
+     "n": "Watermelon",
+     "rebrota": false
+    },
+    {
+     "n": "Bell pepper",
+     "rebrota": true
+    },
+    {
+     "n": "Pumpkin",
+     "rebrota": false
+    },
+    {
+     "n": "Sweet potato",
+     "rebrota": true
+    },
+    {
+     "n": "Eggplant",
+     "rebrota": true
+    },
+    {
+     "n": "Soybean",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -54,6 +82,14 @@ window.SITIO = {
    "n": "Summer",
    "culturas": [
     {
+     "n": "Lettuce",
+     "rebrota": false
+    },
+    {
+     "n": "Potato",
+     "rebrota": false
+    },
+    {
      "n": "Cucumber",
      "rebrota": true
     },
@@ -72,6 +108,26 @@ window.SITIO = {
     {
      "n": "Bell pepper",
      "rebrota": true
+    },
+    {
+     "n": "Pumpkin",
+     "rebrota": false
+    },
+    {
+     "n": "Carrot",
+     "rebrota": false
+    },
+    {
+     "n": "Sweet potato",
+     "rebrota": true
+    },
+    {
+     "n": "Eggplant",
+     "rebrota": true
+    },
+    {
+     "n": "Soybean",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -110,24 +166,32 @@ window.SITIO = {
    "n": "Autumn",
    "culturas": [
     {
-     "n": "Corn",
+     "n": "Lettuce",
+     "rebrota": false
+    },
+    {
+     "n": "Strawberry",
      "rebrota": true
     },
     {
-     "n": "Pumpkin",
-     "rebrota": false
+     "n": "Corn",
+     "rebrota": true
     },
     {
      "n": "Carrot",
      "rebrota": false
     },
     {
-     "n": "Sweet potato",
-     "rebrota": true
+     "n": "Collard greens",
+     "rebrota": false
     },
     {
-     "n": "Eggplant",
-     "rebrota": true
+     "n": "Radish",
+     "rebrota": false
+    },
+    {
+     "n": "Soybean",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -164,6 +228,18 @@ window.SITIO = {
   {
    "n": "Winter",
    "culturas": [
+    {
+     "n": "Lettuce",
+     "rebrota": false
+    },
+    {
+     "n": "Strawberry",
+     "rebrota": true
+    },
+    {
+     "n": "Carrot",
+     "rebrota": false
+    },
     {
      "n": "Collard greens",
      "rebrota": false
@@ -579,7 +655,7 @@ window.SITIO = {
   }
  ],
  "numeros": {
-  "culturas": 19,
+  "culturas": 15,
   "animais": 17,
   "peixes": 21,
   "moradores": 10,
@@ -587,7 +663,7 @@ window.SITIO = {
  },
  "txt": {
   "tipos de animais": "kinds of animals",
-  "culturas": "crops",
+  "culturas de horta": "garden crops",
   "espécies de peixe": "species of fish",
   "moradores": "villagers",
   "festas no ano": "festivals a year",

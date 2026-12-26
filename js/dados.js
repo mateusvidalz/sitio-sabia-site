@@ -15,12 +15,40 @@ window.SITIO = {
      "rebrota": false
     },
     {
-     "n": "Morango",
+     "n": "Pepino",
      "rebrota": true
     },
     {
-     "n": "Pepino",
+     "n": "Milho",
      "rebrota": true
+    },
+    {
+     "n": "Tomate",
+     "rebrota": true
+    },
+    {
+     "n": "Melancia",
+     "rebrota": false
+    },
+    {
+     "n": "Pimentão",
+     "rebrota": true
+    },
+    {
+     "n": "Abóbora",
+     "rebrota": false
+    },
+    {
+     "n": "Batata-doce",
+     "rebrota": true
+    },
+    {
+     "n": "Berinjela",
+     "rebrota": true
+    },
+    {
+     "n": "Soja",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -54,6 +82,14 @@ window.SITIO = {
    "n": "Verão",
    "culturas": [
     {
+     "n": "Alface",
+     "rebrota": false
+    },
+    {
+     "n": "Batata",
+     "rebrota": false
+    },
+    {
      "n": "Pepino",
      "rebrota": true
     },
@@ -72,6 +108,26 @@ window.SITIO = {
     {
      "n": "Pimentão",
      "rebrota": true
+    },
+    {
+     "n": "Abóbora",
+     "rebrota": false
+    },
+    {
+     "n": "Cenoura",
+     "rebrota": false
+    },
+    {
+     "n": "Batata-doce",
+     "rebrota": true
+    },
+    {
+     "n": "Berinjela",
+     "rebrota": true
+    },
+    {
+     "n": "Soja",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -110,24 +166,32 @@ window.SITIO = {
    "n": "Outono",
    "culturas": [
     {
-     "n": "Milho",
+     "n": "Alface",
+     "rebrota": false
+    },
+    {
+     "n": "Morango",
      "rebrota": true
     },
     {
-     "n": "Abóbora",
-     "rebrota": false
+     "n": "Milho",
+     "rebrota": true
     },
     {
      "n": "Cenoura",
      "rebrota": false
     },
     {
-     "n": "Batata-doce",
-     "rebrota": true
+     "n": "Couve",
+     "rebrota": false
     },
     {
-     "n": "Berinjela",
-     "rebrota": true
+     "n": "Rabanete",
+     "rebrota": false
+    },
+    {
+     "n": "Soja",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -164,6 +228,18 @@ window.SITIO = {
   {
    "n": "Inverno",
    "culturas": [
+    {
+     "n": "Alface",
+     "rebrota": false
+    },
+    {
+     "n": "Morango",
+     "rebrota": true
+    },
+    {
+     "n": "Cenoura",
+     "rebrota": false
+    },
     {
      "n": "Couve",
      "rebrota": false
@@ -579,7 +655,7 @@ window.SITIO = {
   }
  ],
  "numeros": {
-  "culturas": 19,
+  "culturas": 15,
   "animais": 17,
   "peixes": 21,
   "moradores": 10,

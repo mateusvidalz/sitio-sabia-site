@@ -15,12 +15,40 @@ window.SITIO = {
      "rebrota": false
     },
     {
-     "n": "Клубника",
+     "n": "Огурец",
      "rebrota": true
     },
     {
-     "n": "Огурец",
+     "n": "Кукуруза",
      "rebrota": true
+    },
+    {
+     "n": "Помидор",
+     "rebrota": true
+    },
+    {
+     "n": "Арбуз",
+     "rebrota": false
+    },
+    {
+     "n": "Сладкий перец",
+     "rebrota": true
+    },
+    {
+     "n": "Тыква",
+     "rebrota": false
+    },
+    {
+     "n": "Батат",
+     "rebrota": true
+    },
+    {
+     "n": "Баклажан",
+     "rebrota": true
+    },
+    {
+     "n": "Соя",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -54,6 +82,14 @@ window.SITIO = {
    "n": "Лето",
    "culturas": [
     {
+     "n": "Салат",
+     "rebrota": false
+    },
+    {
+     "n": "Картофель",
+     "rebrota": false
+    },
+    {
      "n": "Огурец",
      "rebrota": true
     },
@@ -72,6 +108,26 @@ window.SITIO = {
     {
      "n": "Сладкий перец",
      "rebrota": true
+    },
+    {
+     "n": "Тыква",
+     "rebrota": false
+    },
+    {
+     "n": "Морковь",
+     "rebrota": false
+    },
+    {
+     "n": "Батат",
+     "rebrota": true
+    },
+    {
+     "n": "Баклажан",
+     "rebrota": true
+    },
+    {
+     "n": "Соя",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -110,24 +166,32 @@ window.SITIO = {
    "n": "Осень",
    "culturas": [
     {
-     "n": "Кукуруза",
+     "n": "Салат",
+     "rebrota": false
+    },
+    {
+     "n": "Клубника",
      "rebrota": true
     },
     {
-     "n": "Тыква",
-     "rebrota": false
+     "n": "Кукуруза",
+     "rebrota": true
     },
     {
      "n": "Морковь",
      "rebrota": false
     },
     {
-     "n": "Батат",
-     "rebrota": true
+     "n": "Листовая капуста",
+     "rebrota": false
     },
     {
-     "n": "Баклажан",
-     "rebrota": true
+     "n": "Редис",
+     "rebrota": false
+    },
+    {
+     "n": "Соя",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -164,6 +228,18 @@ window.SITIO = {
   {
    "n": "Зима",
    "culturas": [
+    {
+     "n": "Салат",
+     "rebrota": false
+    },
+    {
+     "n": "Клубника",
+     "rebrota": true
+    },
+    {
+     "n": "Морковь",
+     "rebrota": false
+    },
     {
      "n": "Листовая капуста",
      "rebrota": false
@@ -579,7 +655,7 @@ window.SITIO = {
   }
  ],
  "numeros": {
-  "culturas": 19,
+  "culturas": 15,
   "animais": 17,
   "peixes": 21,
   "moradores": 10,
@@ -587,7 +663,7 @@ window.SITIO = {
  },
  "txt": {
   "tipos de animais": "видов животных",
-  "culturas": "культур",
+  "culturas de horta": "огородных культур",
   "espécies de peixe": "вид рыб",
   "moradores": "жителей",
   "festas no ano": "праздников в году",

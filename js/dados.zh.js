@@ -15,12 +15,40 @@ window.SITIO = {
      "rebrota": false
     },
     {
-     "n": "草莓",
+     "n": "黄瓜",
      "rebrota": true
     },
     {
-     "n": "黄瓜",
+     "n": "玉米",
      "rebrota": true
+    },
+    {
+     "n": "番茄",
+     "rebrota": true
+    },
+    {
+     "n": "西瓜",
+     "rebrota": false
+    },
+    {
+     "n": "甜椒",
+     "rebrota": true
+    },
+    {
+     "n": "南瓜",
+     "rebrota": false
+    },
+    {
+     "n": "红薯",
+     "rebrota": true
+    },
+    {
+     "n": "茄子",
+     "rebrota": true
+    },
+    {
+     "n": "大豆",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -54,6 +82,14 @@ window.SITIO = {
    "n": "夏季",
    "culturas": [
     {
+     "n": "生菜",
+     "rebrota": false
+    },
+    {
+     "n": "土豆",
+     "rebrota": false
+    },
+    {
      "n": "黄瓜",
      "rebrota": true
     },
@@ -72,6 +108,26 @@ window.SITIO = {
     {
      "n": "甜椒",
      "rebrota": true
+    },
+    {
+     "n": "南瓜",
+     "rebrota": false
+    },
+    {
+     "n": "胡萝卜",
+     "rebrota": false
+    },
+    {
+     "n": "红薯",
+     "rebrota": true
+    },
+    {
+     "n": "茄子",
+     "rebrota": true
+    },
+    {
+     "n": "大豆",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -110,24 +166,32 @@ window.SITIO = {
    "n": "秋季",
    "culturas": [
     {
-     "n": "玉米",
+     "n": "生菜",
+     "rebrota": false
+    },
+    {
+     "n": "草莓",
      "rebrota": true
     },
     {
-     "n": "南瓜",
-     "rebrota": false
+     "n": "玉米",
+     "rebrota": true
     },
     {
      "n": "胡萝卜",
      "rebrota": false
     },
     {
-     "n": "红薯",
-     "rebrota": true
+     "n": "羽衣甘蓝",
+     "rebrota": false
     },
     {
-     "n": "茄子",
-     "rebrota": true
+     "n": "樱桃萝卜",
+     "rebrota": false
+    },
+    {
+     "n": "大豆",
+     "rebrota": false
     }
    ],
    "flores": [
@@ -164,6 +228,18 @@ window.SITIO = {
   {
    "n": "冬季",
    "culturas": [
+    {
+     "n": "生菜",
+     "rebrota": false
+    },
+    {
+     "n": "草莓",
+     "rebrota": true
+    },
+    {
+     "n": "胡萝卜",
+     "rebrota": false
+    },
     {
      "n": "羽衣甘蓝",
      "rebrota": false
@@ -579,7 +655,7 @@ window.SITIO = {
   }
  ],
  "numeros": {
-  "culturas": 19,
+  "culturas": 15,
   "animais": 17,
   "peixes": 21,
   "moradores": 10,
@@ -587,7 +663,7 @@ window.SITIO = {
  },
  "txt": {
   "tipos de animais": "种动物",
-  "culturas": "种作物",
+  "culturas de horta": "种田园作物",
   "espécies de peixe": "种鱼类",
   "moradores": "位村民",
   "festas no ano": "个年度节日",
