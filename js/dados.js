@@ -366,7 +366,7 @@ window.SITIO = {
  "estimacao": [
   {
    "n": "Cachorro",
-   "d": "Segue você pelo sítio."
+   "d": "Vive solto pelo sítio."
   },
   {
    "n": "Gato",
