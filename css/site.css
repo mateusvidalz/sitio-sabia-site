@@ -272,6 +272,7 @@ td:first-child { font-weight: 700; }
 .perguntas dl { display: grid; gap: 0; max-width: 46rem; }
 .perguntas dl > div { padding: 16px 0; border-bottom: 1px solid var(--linha); }
 .perguntas dt { font-family: var(--rotulo); font-size: 1.05rem; color: var(--ouro); margin-bottom: 4px; }
+.perguntas dd p + p { margin-top: .6em; }
 .rodape { margin-top: clamp(64px, 9vw, 120px); padding: 44px var(--borda) 52px; border-top: 1px solid var(--linha); background: var(--fundo-2); display: grid; justify-items: center; gap: 14px; text-align: center; }
 .rodape img { width: 230px; }
 .rodape p { color: var(--papel); font-weight: 500; }
