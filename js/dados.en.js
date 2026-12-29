@@ -675,8 +675,6 @@ window.SITIO = {
   "No pomar": "In the orchard",
   "No mato": "In the wild",
   ", ": ", ",
-  "Ver na Steam": "View on Steam",
-  "Adicionar à lista de desejos na Steam": "Wishlist on Steam",
   "Sítio Sabiá no %s": "Sítio Sabiá on %s",
   "Seg": "Mon",
   "Ter": "Tue",

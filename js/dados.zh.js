@@ -675,8 +675,6 @@ window.SITIO = {
   "No pomar": "果园里",
   "No mato": "野外",
   ", ": "、",
-  "Ver na Steam": "在 Steam 上查看",
-  "Adicionar à lista de desejos na Steam": "在 Steam 上加入愿望单",
   "Sítio Sabiá no %s": "Sítio Sabiá 的 %s",
   "Seg": "周一",
   "Ter": "周二",

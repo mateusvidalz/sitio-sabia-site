@@ -7,17 +7,6 @@
   function t(k) { return (D.txt && D.txt[k]) || k; }
   function el(tag, texto, classe) { var e = document.createElement(tag); if (texto != null) e.textContent = texto; if (classe) e.className = classe; return e; }
 
-  // Quando a página da Steam existir, coloque o endereço aqui: os avisos "em breve" viram botões.
-  var STEAM = "";
-  if (STEAM) {
-    document.querySelectorAll("[data-steam]").forEach(function (s) {
-      var a = el("a", t("Ver na Steam"), s.className); a.href = STEAM; a.rel = "noopener"; s.replaceWith(a);
-    });
-    document.querySelectorAll("[data-steam-texto]").forEach(function (s) {
-      var a = el("a", t("Adicionar à lista de desejos na Steam")); a.href = STEAM; a.rel = "noopener"; s.replaceWith(a);
-    });
-  }
-
   // ---------- redes sociais ----------
   // Preencha o endereço de cada rede. As que ficarem vazias não aparecem no site.
   var REDES = [

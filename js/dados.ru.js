@@ -675,8 +675,6 @@ window.SITIO = {
   "No pomar": "В саду",
   "No mato": "В лесу",
   ", ": ", ",
-  "Ver na Steam": "Смотреть в Steam",
-  "Adicionar à lista de desejos na Steam": "Добавить в список желаемого в Steam",
   "Sítio Sabiá no %s": "Sítio Sabiá в %s",
   "Seg": "Пн",
   "Ter": "Вт",
