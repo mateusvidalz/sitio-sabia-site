@@ -15,22 +15,60 @@
   li span { font-size: 1.1rem; }
   li small { color: #a3946c; margin-left: 8px; }
   a { color: #17150e; background: #e6b962; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: .95rem; margin-left: 6px; }
+  .topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin: 34px 0 12px; }
+  h2 { font-size: 1.25rem; margin: 0; }
+  button { font: bold 1.05rem Georgia, "Times New Roman", serif; color: #fff4d6; background: #8f3513; border: 0; padding: 12px 22px; border-radius: 8px; cursor: pointer; }
+  button:hover { background: #a84219; }
+  button:disabled { opacity: .7; cursor: default; }
+  :focus-visible { outline: 3px solid #fff4d6; outline-offset: 2px; }
+  .aviso { min-height: 1.5em; margin: 0 0 12px; font-size: .95rem; }
 </style>
 </head>
 <body>
 <main>
 <h1>Anúncios do Instagram por idioma</h1>
 <p>O trailer de 30 segundos pronto para anúncio, em dois formatos: vertical para Reels e Stories, e 4:5 para o feed.</p>
+<section>
+<div class="topo"><h2>Primeira campanha</h2><button type="button">Baixar tudo (8 vídeos)</button></div>
+<p class="aviso" role="status">Cerca de 105 MB. Se o navegador perguntar, permita baixar vários arquivos.</p>
 <ul>
 <li><span>Português <small>pt</small></span><span><a href="sitio_sabia_anuncio_pt_9x16.mp4" download>Reels e Stories (9:16)</a> <a href="sitio_sabia_anuncio_pt_4x5.mp4" download>Feed (4:5)</a></span></li>
 <li><span>English <small>en</small></span><span><a href="sitio_sabia_anuncio_en_9x16.mp4" download>Reels e Stories (9:16)</a> <a href="sitio_sabia_anuncio_en_4x5.mp4" download>Feed (4:5)</a></span></li>
 <li><span>Español <small>es</small></span><span><a href="sitio_sabia_anuncio_es_9x16.mp4" download>Reels e Stories (9:16)</a> <a href="sitio_sabia_anuncio_es_4x5.mp4" download>Feed (4:5)</a></span></li>
 <li><span>日本語 <small>ja</small></span><span><a href="sitio_sabia_anuncio_ja_9x16.mp4" download>Reels e Stories (9:16)</a> <a href="sitio_sabia_anuncio_ja_4x5.mp4" download>Feed (4:5)</a></span></li>
+</ul>
+</section>
+<section>
+<div class="topo"><h2>Outros idiomas</h2><button type="button">Baixar tudo (8 vídeos)</button></div>
+<p class="aviso" role="status">Cerca de 105 MB. Se o navegador perguntar, permita baixar vários arquivos.</p>
+<ul>
 <li><span>Deutsch <small>de</small></span><span><a href="sitio_sabia_anuncio_de_9x16.mp4" download>Reels e Stories (9:16)</a> <a href="sitio_sabia_anuncio_de_4x5.mp4" download>Feed (4:5)</a></span></li>
 <li><span>Français <small>fr</small></span><span><a href="sitio_sabia_anuncio_fr_9x16.mp4" download>Reels e Stories (9:16)</a> <a href="sitio_sabia_anuncio_fr_4x5.mp4" download>Feed (4:5)</a></span></li>
 <li><span>Polski <small>pl</small></span><span><a href="sitio_sabia_anuncio_pl_9x16.mp4" download>Reels e Stories (9:16)</a> <a href="sitio_sabia_anuncio_pl_4x5.mp4" download>Feed (4:5)</a></span></li>
 <li><span>한국어 <small>ko</small></span><span><a href="sitio_sabia_anuncio_ko_9x16.mp4" download>Reels e Stories (9:16)</a> <a href="sitio_sabia_anuncio_ko_4x5.mp4" download>Feed (4:5)</a></span></li>
 </ul>
+</section>
 </main>
+<script>
+// Um clique baixa todos os vídeos do grupo, um de cada vez, direto na pasta de downloads.
+document.querySelectorAll("section").forEach(function (grupo) {
+  var botao = grupo.querySelector("button"), aviso = grupo.querySelector(".aviso");
+  var links = grupo.querySelectorAll("a[download]");
+  botao.addEventListener("click", function () {
+    var i = 0;
+    botao.disabled = true;
+    (function proximo() {
+      if (i === links.length) {
+        aviso.textContent = "Os " + links.length + " downloads começaram. Se faltar algum, permita vários downloads no aviso do navegador e clique de novo.";
+        botao.disabled = false;
+        return;
+      }
+      links[i++].click();
+      aviso.textContent = "Começando o download " + i + " de " + links.length + "...";
+      setTimeout(proximo, 1200);
+    })();
+  });
+});
+</script>
 </body>
 </html>
