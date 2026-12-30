@@ -135,6 +135,8 @@ a.selo:hover { background: var(--brasa); }
   box-shadow: 0 4px 0 var(--ocre); transition: transform .12s ease, box-shadow .12s ease;
 }
 .botao:hover { transform: translateY(2px); box-shadow: 0 2px 0 var(--ocre); }
+.botao.vazado { color: var(--papel); background: rgba(23, 21, 14, .55); box-shadow: inset 0 0 0 2px var(--ouro); }
+.botao.vazado:hover { transform: none; background: rgba(23, 21, 14, .85); box-shadow: inset 0 0 0 2px var(--papel); }
 .aviso { font-weight: 500; color: var(--papel); }
 
 /* ---------- números ---------- */
